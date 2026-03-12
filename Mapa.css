@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #c62828;
+    background-color: #5681ab;
+}
+.topo{
+    background: #c62828;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    font-size: 26px;
+}
+
+.lista-hospitais h2{
+    margin-bottom: 15px;
+    color: #333;
+}
+.hospitais{
+    background: #fafafa;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0,3s;
+}
+.hospitais.hover{
+    transform: scale(1.02);
+}
+.hospitais h3{
+    color: #b71c1c;
+    margin-bottom: 5px;
+}
+.input{
+    background: #c62828;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* Estilização dos botões "Ver rota" */
+section a[target="_blank"] {
+    display: inline-block;
+    background-color: #c62828; /* Vermelho correspondente ao seu topo */
+    color: white;              /* Letras brancas */
+    padding: 8px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border: 1px solid #000000; /* Borda fina preta */
+    border-radius: 6px;        /* Bordas levemente arredondadas */
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+/* Efeito ao passar o rato (hover) */
+section a[target="_blank"]:hover {
+    background-color: #b71c1c; /* Um vermelho levemente mais escuro */
+    transform: scale(1.05);    /* Pequeno aumento para feedback visual */
+}
+.btn-voltar {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.topo {
+    background: #c62828;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: relative; /* Necessário para posicionar a seta dentro dele */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+}
+
+.seta-voltar {
+    position: absolute;
+    left: 20px;         /* Distância da borda esquerda */
+    top: 50%;           /* Centraliza verticalmente no topo */
+    transform: translateY(-50%); /* Ajuste fino da centralização */
+    color: white;
+    text-decoration: none;
+    font-size: 32px;    /* Tamanho da seta */
+    font-weight: bold;
+    line-height: 1;
+}
+
+.seta-voltar:hover {
+    color: #ffcccc;     /* Feedback visual ao passar o mouse */
+}
+
+.topo h1 {
+    font-size: 22px;
+    margin: 0;
+    padding: 0 40px;    /* Espaço lateral para não bater na seta */
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeos - Vida Alerta</title>
+    <link rel="stylesheet" href="Video.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body { background-color: #5e8bb9; padding-bottom: 20px; }
+
+.topo-video {
+    background: #c62828;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.btn-voltar {
+    position: absolute;
+    left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container-videos { padding: 15px; max-width: 500px; margin: auto; }
+
+.card-video {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.thumbnail {
+    position: relative;
+    height: 150px;
+    background: #000;
+}
+
+.thumbnail img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+
+.thumbnail i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    color: white;
+}
+
+.info-video { padding: 15px; }
+
+.info-video h3 { color: #c62828; margin-bottom: 5px; }
+
+.info-video p { color: #666; font-size: 14px; margin-bottom: 15px; }
+
+.btn-assistir {
+    display: block;
+    background: #d32f2f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid black;
+}
+</style>
+<body>
+    <header class="topo-video">
+        <a href="My app.html" class="btn-voltar">←</a>
+        <h1 id="titulo-video">Vídeos Demonstrativos</h1>
+    </header>
+
+    <main class="container-videos">
+        <div class="card-video">
+            <div class="thumbnail">
+                <i class="fas fa-play-circle"></i>
+                <img src="thumb-rcp.jpg" alt="RCP">
+            </div>
+            <div class="info-video">
+                <h3 data-i18n="v1_titulo">Como fazer RCP</h3>
+                <p data-i18n="v1_desc">Passo a passo da reanimação.</p>
+                <a href="https://www.youtube.com/watch?v=Exemplo1" target="_blank" class="btn-assistir">ASSISTIR</a>
+            </div>
+        </div>
+
+        <div class="card-video">
+            <div class="thumbnail">
+                <i class="fas fa-play-circle"></i>
+                <img src="thumb-engasgo.jpg" alt="Desengasgo">
+            </div>
+            <div class="info-video">
+                <h3 data-i18n="v2_titulo">Manobra de Engasgo</h3>
+                <p data-i18n="v2_desc">Técnica para adultos e crianças.</p>
+                <a href="https://www.youtube.com/watch?v=Exemplo2" target="_blank" class="btn-assistir">ASSISTIR</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+    const idiomaSalvo = localStorage.getItem('idiomaPreferido') || 'pt';
+
+    const traducoes = {
+        'pt': {
+            'topo': 'Vídeos Demonstrativos',
+            'v1_titulo': 'Como fazer RCP',
+            'v1_desc': 'Passo a passo da reanimação.',
+            'v2_titulo': 'Manobra de Engasgo',
+            'v2_desc': 'Técnica para adultos e crianças.'
+        },
+        'en': { // Macua
+            'topo': 'Ivideo Yoothonyerya',
+            'v1_titulo': 'Moota oopura RCP',
+            'v1_desc': 'Mwaattamanelo oowaakuveya.',
+            'v2_titulo': 'Moota oomaliha oothitwa',
+            'v2_desc': 'Okhaliherya atthu aunnuwa.'
+        },
+        'es': { // Changana
+            'topo': 'Tivhidiyo ta ku kombisa',
+            'v1_titulo': 'Njhani ku maha RCP',
+            'v1_desc': 'Mpfuno wa xihatla.',
+            'v2_titulo': 'Mpfuno wa ku txhava',
+            'v2_desc': 'Tindlela ta ku pfuna vanhu.'
+        }
+    };
+
+    function aplicarTraducao() {
+        const t = traducoes[idiomaSalvo];
+        document.getElementById('titulo-video').innerText = t.topo;
+        
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const chave = el.getAttribute('data-i18n');
+            if (t[chave]) el.innerText = t[chave];
+        });
+    }
+
+    aplicarTraducao();
+});
+    </script>
+</body>
+</html>

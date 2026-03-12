@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #5e8bb9;
+    padding-bottom: 80px; /* Espaço para o rodapé */
+}
+
+/* Topo Estilizado */
+.topo-emergencia {
+    background: #c62828;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.seta-voltar {
+    position: absolute;
+    left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+/* Container de Conteúdo */
+.container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+/* Card de Passos */
+.card-instrucoes {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.passo {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.passo:last-child { margin-bottom: 0; }
+
+.numero {
+    background: #d32f2f;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.texto h3 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.texto p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Card de Imagem e Vídeo */
+.card-media {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.foto-rcp {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.legenda {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.btn-video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #000;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-video:hover {
+    background: #333;
+}
+
+/* Rodapé Informativo */
+.rodape-rcp {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #d32f2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}

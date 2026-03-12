@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Alerta</title>
+    <link rel="stylesheet" href="Meu formulario.css">
+</head>
+<body>
+    <div class="Yolanda">
+        <div class="logo-containert">
+           <h1>Vida Alerta</h1>
+           <h2>Sua vida em boas maos</h2>
+    </div>
+
+    <form class="formulario" id="formLogin">
+        <div class="campo">
+            <p>
+            <label for="inome">Nome</label>
+            <input type="text" name="nome" id="inome" required placeholder="Escreva o seu nome">
+
+        </p>
+             <p>
+            <label for="iemail">Email/Telefone</label>
+            <input type="email" name="email" id="iemail" required placeholder="Escreva o seu Email/Telefone">
+
+        </p>
+        <p>
+            <label for="isenha">Senha</label>
+            <input type="password" name="password" id="isenha" required maxlength="10" placeholder="Escreva a tua senha">
+        </p>
+        </div>
+        
+        <p id="mensagem"></p>
+
+        <a href="#" class="esqueceu">Esqueceu a senha?</a>
+
+        <button type="submit" class="btn-entrar">ENTRAR</button>
+<p id="mensagem"></p>
+    </form>
+
+       <div class="rodape-login">
+        <p>Nao tem conta?</p>
+        <a href="Registe-se.html">Registe-se</a></p>
+        
+       </div>
+       </div>
+
+       <script>
+      const form = document.getElementById("formLogin");
+      const mensagem = document.getElementById("mensagem");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault(); 
+
+        const nome = document.getElementById("inome").value.trim();
+        const email = document.getElementById("iemail").value.trim();
+        const senha = document.getElementById("isenha").value.trim();
+
+        if (nome === "" || email === "" || senha === "") {
+            mensagem.textContent = "Por favor, preencha todos os campos!";
+            mensagem.style.color = "red";
+        } else {
+            mensagem.textContent = "Campos preenchidos com sucesso!";
+            mensagem.style.color = "green";
+
+            
+            setTimeout(() => {
+                window.location.href = "My app.html";
+            }, 1000);
+        }
+      });
+       </script>
+       
+    
+</body>
+</html>

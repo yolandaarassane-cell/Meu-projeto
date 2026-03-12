@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Configurações</title>
+<link rel="stylesheet" href="Definicoes.css">
+</head>
+<body>
+
+<header class="topo-definicoes">
+        <a href="My app.html" class="btn-voltar">←</a>
+        <h1>Definicoes</h1>
+    </header>
+<div class="opcao">
+<label for="notificacoes">
+<span id="txtNotificacoes">Ativar Notificações</span>
+<input type="checkbox" id="notificacoes">
+</label>
+</div>
+
+<div class="opcao">
+<label for="modoEscuro">
+<span id="txtModoEscuro">Modo Escuro</span>
+<input type="checkbox" id="modoEscuro">
+</label>
+</div>
+
+<div class="opcao">
+<label id="labelVolume">
+Volume do alerta: <span id="valorVolume">50</span>%
+</label>
+<input type="range" id="volume" min="0" max="100" value="50">
+<button type="button" id="btnTestarSom">🔊 Testar Som</button>
+</div>
+
+<div class="opcao">
+<label id="txtIdioma">Idioma</label>
+<select id="idioma">
+  <option value="pt" selected>Português</option>
+  <option value="en">Macua</option>
+  <option value="es">Changana</option>
+</select>
+</div>
+
+<button type="button" id="btnGuardar">Guardar Alterações</button>
+
+</div>
+<script>
+// 1. Lógica do Modo Escuro
+const switchModoEscuro = document.getElementById('modoEscuro');
+
+switchModoEscuro.addEventListener('change', () => {
+    // Quando ativado, o body recebe a classe 'modo-escuro'
+    // que você já definiu no CSS para mudar as cores
+    document.body.classList.toggle('modo-escuro');
+    
+    // Pequeno ajuste: Você pediu para mudar de Azul para Branco no clique
+    if(document.body.classList.contains('modo-escuro')) {
+        document.body.style.background = "#ffffff";
+        document.body.style.color = "#000000";
+    } else {
+        document.body.style.background = "#5e8bb9"; // Azul original
+        document.body.style.color = "";
+    }
+});
+
+// 2. Lógica de Tradução (Português, Macua e Changana)
+const selectorIdioma = document.getElementById('idioma');
+
+const traducoes = {
+    'pt': {
+        'titulo': 'Definições',
+        'notificacoes': 'Ativar Notificações',
+        'modoEscuro': 'Modo Escuro',
+        'volume': 'Volume do alerta:',
+        'idiomaLabel': 'Idioma',
+        'btnGuardar': 'Guardar Alterações',
+        'btnTestar': '🔊 Testar Som'
+    },
+    'en': { // Macua
+        'titulo': 'Muthithenyo',
+        'notificacoes': 'Opurela Inotificações',
+        'modoEscuro': 'Iphiro Yooriipa',
+        'volume': 'Onuupale wa nio:',
+        'idiomaLabel': 'Enuumelo',
+        'btnGuardar': 'Osunga Marukunuxo',
+        'btnTestar': '🔊 Weeha Nio'
+    },
+    'es': { // Changana
+        'titulo': 'Kulamula',
+        'notificacoes': 'Pfuxa Notificações',
+        'modoEscuro': 'Xiyimo xa Munyama',
+        'volume': 'Mpumulo wa mpumulo:',
+        'idiomaLabel': 'Lirimi',
+        'btnGuardar': 'Hlayisa ku txintxa',
+        'btnTestar': '🔊 Ringeta Mpumulo'
+    }
+};
+
+selectorIdioma.addEventListener('change', (e) => {
+    const lang = e.target.value;
+    const t = traducoes[lang];
+
+    // Atualiza os textos na página
+    document.querySelector('.topo-definicoes h1').innerText = t.titulo;
+    document.getElementById('txtNotificacoes').innerText = t.notificacoes;
+    document.getElementById('txtModoEscuro').innerText = t.modoEscuro;
+    document.getElementById('labelVolume').childNodes[0].textContent = t.volume + " ";
+    document.getElementById('txtIdioma').innerText = t.idiomaLabel;
+    document.getElementById('btnGuardar').innerText = t.btnGuardar;
+    document.getElementById('btnTestarSom').innerText = t.btnTestar;
+});
+
+// 3. Atualização visual do Volume
+const slider = document.getElementById('volume');
+const valorVolume = document.getElementById('valorVolume');
+
+slider.addEventListener('input', () => {
+    valorVolume.innerText = slider.value;
+});
+
+// 4. Botão Guardar
+document.getElementById('btnGuardar').addEventListener('click', () => {
+    alert("Alterações guardadas com sucesso!");
+});
+</script>
+
+<script>const seletor = document.getElementById('idioma');
+
+// 1. Marcar no seletor o idioma que já está salvo
+seletor.value = localStorage.getItem('idiomaPreferido') || 'pt';
+
+// 2. Salvar quando o usuário mudar
+seletor.addEventListener('change', (e) => {
+    const novoIdioma = e.target.value;
+    localStorage.setItem('idiomaPreferido', novoIdioma); // Salva no navegador
+    
+    // Opcional: Alerta em Macua/Changana/PT confirmando o salvamento
+    aplicarTraducoes(); // Traduz a página de definições na hora
+    alert("Idioma alterado com sucesso!");
+});
+</script>
+</body>
+</html>

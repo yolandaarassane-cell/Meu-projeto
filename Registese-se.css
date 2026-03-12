@@ -1,0 +1,86 @@
+body{
+    background: #5681ab;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+.logo-container{
+    text-align: center;
+    margin-bottom: 70px;
+    
+}
+
+h1{
+    color: #d32f2f; 
+    font-size: 24px;
+    margin: 0;
+}
+
+p{
+    color: #888; 
+    font-size: 14px;
+}
+
+.formulario{
+    width: 100%;
+}
+
+.campo{
+    margin-bottom: 20px;
+}
+
+.campo label{
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.campo input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+
+}
+
+.esqueceu{
+    display: block;
+    text-align:right ;
+    font-size: 12px;
+    color: #d32f2f;
+    text-decoration: none;
+    margin-bottom: 30px;
+}
+
+.btn-entrar{
+    display: block;
+    background: #d32f2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(211, 47, 47, 0.3);
+}
+
+.rodape-login{
+    position: absolute;
+    bottom: 30px;
+    font-size: 13px;
+    color: #666;
+}
+
+.rodape-login a{
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: bold;
+}

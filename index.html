@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Alerta</title>
+    <link rel="stylesheet" href="Primeira tela.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <span>+</span>
+        </div>
+
+        <h1>Vida Agora</h1>
+        <p>
+            Bem-vindo! Aqui você encontra orientações rápidas e seguras
+            para agir em situações de emergência.
+        </p>
+
+       <a href="Meu formulario.html" class="btn-seguinte">SEGUINTE</a>
+    </div>
+
+    <script>
+       const botao = document.querySelector(".btn");
+
+       botao.addEventListener("click", function (event) {
+        event.preventDefault();
+        window.location.href = "Meu formulario.html";
+       });
+    </script>
+
+    
+</body>
+</html>

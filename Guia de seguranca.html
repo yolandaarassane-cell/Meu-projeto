@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Seguranca e Primeiros Socorros</title>
+    <link rel="stylesheet" href="Guia de Seguranca.css">
+</head>
+<body>
+    
+    <header>
+        <h1>Guia de Seguranca e Primeiros Socorros</h1>
+        <p>Orientacoes basicas para agir em situacoes de Grande-Emergencia </p>
+    </header>
+    
+    <main>
+
+        <section>
+            <h2>🚨 Acidentes em Geral</h2>
+            <ul>
+                <li>Mantenha a calma e avalie a situacao</li>
+                <li>Afaste a vitima de perigo imediato</li>
+                <li>Chame ajuda profissional de imediato</li>
+                <li>Nunca administre medicamentos sem orientacao medica</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🔥 Queimaduras</h2>
+            <ul>
+                <li>Resfrie a area com agua corrente por 10 a 20 minutos</li>
+                <li>Nao estore bolhas</li>
+                <li>Nao aplique pasta de dente, manteiga ou oleo</li>
+                <li>Procure atendimento em queimaduras graves</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🩹 Ferimentos e cortes</h2>
+            <ul>
+                <li>Lave a mao antes de tocar no ferimento</li>
+                <li>Limpe o locar com agua corrente</li>
+                <li>Comprima para estancar o sangramento</li>
+                <li>Cubra com um curativo limppo</li>
+            </ul>
+        </section>
+        <section>
+            <h2>🌊 Afogamento</h2>
+            <ul>
+                <li>Nao entre na agua se nao souber nadar</li>
+                <li>Chame o servico de emergencia imediatamente</li>
+                <li>Se possivel jogue um objecto flutuante</li>
+                <li>Inicie reanimacao (RCP) se a vitima nao respirar</li>
+            </ul>
+        </section>
+        <section>
+            <h2>❤️ Ataque Cardiaco</h2>
+            <li>Dor no peito, falta de ar e suor excessivo sao sinais comuns</li>
+            <li>Mantenha a pessoa sentada e calma</li>
+            <li>Chame o socorro medico imediatamente</li>
+            <li>Nao oferenca comida e nem bebida</li>
+        </section>
+
+        <section>
+            <h2>⚡ Choque Electrico</h2>
+            <ul>
+                <li>Deslique a fonte de energia antes de tocar na vitima</li>
+                <li>Nao use objectos metalicos</li>
+                <li>Verifique respiracao e batimentos</li>
+                <li>Procure atendimento medico urgente</li>
+            </ul>
+        </section>
+        <section>
+            <h2>☎️ Telefones de Emergencias</h2>
+            <li>Emergencia geral 112</li>
+            <li>Policia 119</li>
+            <li>Bombeiros 198</li>
+            <li>Ambulancia 117</li>
+        </section>
+    </main>
+    <a href="My app.html" class="btn-voltar">Voltar</a>
+    <footer>
+        <p>@ 2026 - Guia de Seguranca e Primeiros Socorros</p>
+    </footer>
+
+<script>
+const secoes = document.querySelectorAll("main section");
+
+secoes.forEach(sec => {
+  sec.addEventListener("click", () => {
+    secoes.forEach(s => s.classList.remove("destacada"));
+    sec.classList.add("destacada");
+  });
+});
+</script>
+
+
+</body>
+</html>

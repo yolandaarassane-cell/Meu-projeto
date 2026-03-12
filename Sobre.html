@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Vida Alerta</title>
+    <link rel="stylesheet" href="Sobre.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="topo-sobre">
+        <a href="My app.html" class="btn-voltar"><i class="fas fa-arrow-left"></i></a>
+        <h1>Sobre o Vida Alerta</h1>
+    </header>
+
+    <main class="conteudo-sobre">
+        <div class="cartao-sobre">
+            <div class="logo-reduzida">+</div>
+            <h2>Nossa Missão</h2>
+            <p>O <strong>Vida Alerta</strong> nasceu com o propósito de salvar vidas através da informação rápida. Em momentos de emergência, cada segundo conta. Nosso objetivo é fornecer guias práticos e diretos para que qualquer pessoa possa prestar os primeiros socorros até a chegada da ajuda profissional.</p>
+        </div>
+
+        <section class="info-adicional">
+            <div class="topico">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Segurança</h3>
+                <p>Informações baseadas em protocolos de emergência padrão.</p>
+            </div>
+
+            <div class="topico">
+                <i class="fas fa-clock"></i>
+                <h3>Rapidez</h3>
+                <p>Interface desenhada para acesso imediato ao que importa.</p>
+            </div>
+        </section>
+
+        <div class="versao-app">
+            <p>Versão 1.0.0 (2026)</p>
+            <p>Desenvolvido para salvar vidas.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vida Alerta - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const main = document.querySelector('main');
+    main.style.opacity = "0";
+    main.style.transition = "opacity 0.8s ease-in";
+    
+    setTimeout(() => {
+        main.style.opacity = "1";
+    }, 100);
+});
+    </script>
+
+</body>
+</html>

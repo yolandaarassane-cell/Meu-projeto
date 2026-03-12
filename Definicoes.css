@@ -1,0 +1,124 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #5e8bb9;
+    transition: 0.3s;
+}
+/* Estado padrão (Modo Claro) */
+body {
+    background-color: #5e8bb9; /* O azul que você definiu */
+    color: #000;
+}
+
+/* Estado Modo Escuro */
+body.modo-escuro {
+    background-color: #121212 !important; /* Azul vira quase preto */
+    color: #ffffff;
+}
+
+body.modo-escuro .container {
+    background: #1e1e1e; /* Fundo do container principal */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+body.modo-escuro .opcao {
+    background: #2d2d2d; /* Cards escuros */
+    color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+body.modo-escuro .opcao label {
+    color: #ffffff;
+}
+
+/* Ajuste nos inputs para ficarem visíveis no escuro */
+body.modo-escuro select, 
+body.modo-escuro input[type="range"] {
+    background: #3d3d3d;
+    color: white;
+    border: 1px solid #555;
+}
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.opcao {
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.opcao label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-weight: bold;
+}
+
+input[type="range"], select {
+    width: 100%;
+    margin-top: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    background: #f61423;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c50f1a;
+}
+
+
+body.modo-escuro {
+    background: #1e1e1e;
+    color: white;
+}
+
+body.modo-escuro .container {
+    background: #2c2c2c;
+}
+
+body.modo-escuro .opcao {
+    background: #3a3a3a;
+    color: white;
+}
+
+.topo-definicoes {
+    background-color: #d32f2f;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-voltar {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
